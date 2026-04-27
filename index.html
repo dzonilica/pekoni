@@ -1,0 +1,2309 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pekoni Kombi Prevoz — Selidbe i prevoz robe iz Novog Sada</title>
+<meta name="description" content="Pekoni Kombi Prevoz — pouzdan kombi prevoz, selidbe stanova i kancelarija. Opel Vivaro L2 LONG, nosivost 1.2 tone. Novi Sad i ceo region. Pozovite 063/524-231." />
+<meta name="theme-color" content="#f5f0e6" />
+<link rel="icon" type="image/png" href="images/logo.png" />
+
+<!-- OG -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Pekoni Kombi Prevoz — Selidbe i prevoz robe" />
+<meta property="og:description" content="Opel Vivaro L2 LONG, do 1.2 tone. Pažljivo, brzo i tačno na vreme. Novi Sad i ceo region." />
+<meta property="og:image" content="images/van-front.jpg" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..900,0..100;1,9..144,300..900,0..100&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     PEKONI · LIGHT EDITORIAL THEME
+     ============================================================ */
+
+  :root{
+    /* Surfaces */
+    --bg:           #f4eee2;   /* warm cream */
+    --bg-soft:      #efe7d6;   /* subtle warm */
+    --paper:        #fbf7ee;   /* lighter "paper" */
+    --paper-2:      #ffffff;   /* white card */
+
+    /* Ink */
+    --ink:          #14110d;   /* near-black, warm */
+    --ink-soft:     #2c2620;
+    --ink-mute:     #6b5e4d;
+    --ink-faint:    #a39581;
+
+    /* Lines */
+    --rule:         rgba(20,17,13,.14);
+    --rule-strong:  rgba(20,17,13,.28);
+
+    /* Accents */
+    --clay:         #b94a1c;   /* primary accent — burnt clay */
+    --clay-deep:    #8d3712;   /* hover */
+    --moss:         #2d4a36;   /* secondary, occasional */
+    --gold:         #b88f3f;
+
+    /* Typography */
+    --serif:  'Fraunces', 'Georgia', serif;
+    --sans:   'DM Sans', system-ui, -apple-system, sans-serif;
+    --mono:   'IBM Plex Mono', 'SF Mono', monospace;
+  }
+
+  /* ====================== RESET ====================== */
+  *,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+  html{ scroll-behavior:smooth; }
+  body{
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16.5px;
+    line-height: 1.55;
+    font-feature-settings: "ss01", "cv11";
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(circle at 20% 0%, rgba(185,74,28,.04) 0%, transparent 40%),
+      radial-gradient(circle at 80% 100%, rgba(45,74,54,.04) 0%, transparent 40%);
+  }
+  img,svg{ display:block; max-width:100%; }
+  a{ color:inherit; text-decoration:none; }
+  button{ font:inherit; cursor:pointer; border:none; background:none; color:inherit; }
+  ::selection{ background: var(--clay); color: var(--paper); }
+
+  /* ====================== UTILITIES ====================== */
+  .container{ width: min(1280px, 92vw); margin: 0 auto; }
+  .container-wide{ width: min(1440px, 94vw); margin: 0 auto; }
+
+  .display{
+    font-family: var(--serif);
+    font-weight: 380;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    letter-spacing: -.022em;
+    line-height: .96;
+  }
+  .display-bold{
+    font-family: var(--serif);
+    font-weight: 700;
+    font-variation-settings: "opsz" 144, "SOFT" 20;
+  }
+  .italic{ font-style: italic; font-variation-settings: "opsz" 144, "SOFT" 70; }
+
+  .eyebrow{
+    font-family: var(--mono);
+    font-size: 11.5px;
+    font-weight: 500;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .eyebrow-clay{ color: var(--clay); }
+
+  .rule{
+    height: 1px;
+    background: var(--rule);
+    border: none;
+  }
+  .rule-strong{ background: var(--rule-strong); }
+
+  /* ====================== TOP BAR ====================== */
+  .topbar{
+    background: var(--ink);
+    color: var(--paper);
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+  }
+  .topbar-inner{
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    padding: 10px 0;
+    gap: 20px;
+  }
+  .topbar-left{
+    display:flex; gap: 28px; align-items:center;
+    color: rgba(251,247,238,.7);
+  }
+  .topbar-left span{ display:inline-flex; align-items:center; gap: 8px; }
+  .topbar-left .dot{
+    width: 6px; height: 6px;
+    background: var(--clay);
+    border-radius: 50%;
+    display:inline-block;
+    animation: pulse 2.5s ease-in-out infinite;
+  }
+  @keyframes pulse{
+    0%,100%{ opacity:1; transform: scale(1); }
+    50%{ opacity:.4; transform: scale(.7); }
+  }
+  .topbar a:hover{ color: var(--clay); }
+  @media (max-width: 720px){
+    .topbar-left span:nth-child(2){ display:none; }
+  }
+
+  /* ====================== NAV ====================== */
+  .nav{
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(244,238,226,.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--rule);
+  }
+  .nav-inner{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    gap: 24px;
+  }
+  .brand{
+    display:flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .brand-mark{
+    width: 44px; height: 44px;
+    
+    border-radius: 10px;
+    overflow: hidden;
+    display:grid; place-items:center;
+    flex-shrink: 0;
+  }
+  .brand-mark img{
+    width: 110%; height: 110%; object-fit: cover;
+  }
+  .brand-text{
+    line-height: 1;
+  }
+  .brand-text .name{
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 22px;
+    letter-spacing: -.01em;
+    font-variation-settings: "opsz" 14;
+  }
+  .brand-text .tag{
+    margin-top: 4px;
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  .nav-links{
+    display:flex;
+    gap: 38px;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-weight: 500;
+  }
+  .nav-links a{
+    color: var(--ink-soft);
+    position:relative;
+    padding: 4px 0;
+    transition: color .2s ease;
+  }
+  .nav-links a::after{
+    content:'';
+    position:absolute;
+    bottom:0; left:0;
+    width:0; height:1.5px;
+    background: var(--clay);
+    transition: width .25s ease;
+  }
+  .nav-links a:hover{ color: var(--ink); }
+  .nav-links a:hover::after{ width: 100%; }
+
+  .nav-cta{
+    display:inline-flex;
+    align-items:center;
+    gap: 10px;
+    padding: 12px 20px;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 999px;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: .02em;
+    transition: background .2s ease, transform .2s ease;
+  }
+  .nav-cta:hover{ background: var(--clay); transform: translateY(-1px); }
+  .nav-cta svg{ width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2.4; }
+
+  @media (max-width: 920px){ .nav-links{ display: none; } }
+
+  /* ====================== HERO ====================== */
+  .hero{
+    position: relative;
+    padding: 20px 0 60px;
+    overflow: hidden;
+  }
+
+  .hero-grid{
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    gap: 60px;
+    align-items: end;
+  }
+  @media (max-width: 980px){
+    .hero-grid{ grid-template-columns: 1fr; gap: 40px; }
+  }
+
+  .hero-headline{
+    font-size: clamp(58px, 9vw, 156px);
+    color: var(--ink);
+  }
+  .hero-headline .clay{ color: var(--clay); }
+  .hero-headline .italic{ display: inline-block; }
+  .hero-headline .underline-line{
+    position: relative;
+    display: inline-block;
+  }
+  .hero-headline .underline-line::after{
+    content:'';
+    position:absolute;
+    left: 0; right: 0;
+    bottom: .04em;
+    height: .12em;
+    background: var(--clay);
+    opacity: .25;
+    z-index: -1;
+  }
+
+  .hero-meta{
+    margin-top: 28px;
+    display:flex;
+    gap: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .hero-meta-divider{
+    width: 1px; height: 18px;
+    background: var(--rule-strong);
+  }
+
+  .hero-lede{
+    margin-top: 36px;
+    max-width: 56ch;
+    font-size: 19px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .hero-lede strong{ color: var(--ink); font-weight: 600; }
+
+  .hero-cta-row{
+    margin-top: 40px;
+    display:flex; gap: 14px; flex-wrap: wrap;
+  }
+  .btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    border-radius: 999px;
+    font-size: 14.5px;
+    font-weight: 600;
+    letter-spacing: .01em;
+    transition: all .25s cubic-bezier(.2,.7,.2,1);
+    border: 1.5px solid transparent;
+    will-change: transform;
+  }
+  .btn svg{ width: 16px; height: 16px; }
+  .btn-primary{
+    background: var(--clay);
+    color: var(--paper);
+  }
+  .btn-primary:hover{
+    background: var(--clay-deep);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -8px rgba(185,74,28,.45);
+  }
+  .btn-ghost{
+    border-color: var(--ink);
+    color: var(--ink);
+  }
+  .btn-ghost:hover{
+    background: var(--ink);
+    color: var(--paper);
+    transform: translateY(-2px);
+  }
+
+  /* hero side — featured card */
+  .hero-feature{
+    position: relative;
+  }
+  .hero-photo{
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 4/5;
+    border: 1px solid var(--rule);
+    background: var(--paper-2);
+    position: relative;
+  }
+  .hero-photo img{
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center 70%;
+  }
+  .hero-feature::before{
+    content:'';
+    position: absolute;
+    inset: 14px;
+    border: 1px solid var(--rule);
+    border-radius: 16px;
+    transform: translate(14px, 14px);
+    z-index: -1;
+    background: var(--paper);
+  }
+
+  .hero-badge{
+    position: absolute;
+    top: 24px; left: 24px;
+    background: var(--paper);
+    padding: 12px 16px;
+    border-radius: 999px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: var(--ink);
+    box-shadow: 0 6px 18px -6px rgba(20,17,13,.18);
+    display:inline-flex;
+    align-items:center;
+    gap: 8px;
+  }
+  .hero-badge .dot{
+    width: 6px; height: 6px;
+    background: var(--clay);
+    border-radius: 50%;
+  }
+  .hero-rating{
+    position: absolute;
+    bottom: 24px; left: 24px;
+    background: var(--paper);
+    padding: 16px 18px;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px -10px rgba(20,17,13,.25);
+    display:flex; align-items:center; gap: 14px;
+  }
+  .hero-rating .num{
+    font-family: var(--serif);
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--ink);
+  }
+  .hero-rating .stars{
+    display:flex; gap: 2px;
+    margin-bottom: 4px;
+  }
+  .hero-rating .stars svg{ width: 12px; height: 12px; fill: var(--clay); }
+  .hero-rating .lbl{
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* ====================== STATS STRIP ====================== */
+  .stats-strip{
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    padding: 36px 0;
+    background: var(--paper);
+  }
+  .stats-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+  @media (max-width: 800px){
+    .stats-grid{ grid-template-columns: repeat(2, 1fr); gap: 30px 0; }
+  }
+  .stat{
+    padding: 0 30px;
+    border-right: 1px solid var(--rule);
+    text-align: left;
+  }
+  .stat:last-child{ border-right: none; }
+  .stat:first-child{ padding-left: 0; }
+  @media (max-width: 800px){
+    .stat{ padding: 0 20px; }
+    .stat:nth-child(2){ border-right: none; padding-right: 0; }
+    .stat:nth-child(3){ padding-left: 0; }
+  }
+
+  .stat-num{
+    font-family: var(--serif);
+    font-size: 56px;
+    font-weight: 320;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    line-height: 1;
+    color: var(--ink);
+    letter-spacing: -.02em;
+  }
+  .stat-num .unit{
+    font-family: var(--mono);
+    font-size: 16px;
+    color: var(--clay);
+    margin-left: 4px;
+    letter-spacing: 0;
+  }
+  .stat-num .italic{
+    font-style: italic;
+    font-variation-settings: "opsz" 144, "SOFT" 70;
+    color: var(--clay);
+  }
+  .stat-lbl{
+    margin-top: 10px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* ====================== MARQUEE ====================== */
+  .marquee{
+    overflow: hidden;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .marquee-track{
+    display: flex;
+    gap: 60px;
+    white-space: nowrap;
+    animation: scroll 42s linear infinite;
+    font-family: var(--serif);
+    font-weight: 360;
+    font-variation-settings: "opsz" 144;
+    font-size: 36px;
+    color: var(--ink);
+    letter-spacing: -.01em;
+  }
+  .marquee-track .row{
+    display:inline-flex;
+    align-items:center;
+    gap: 60px;
+  }
+  .marquee-track em{
+    color: var(--clay);
+    font-style: italic;
+    font-variation-settings: "opsz" 144, "SOFT" 70;
+  }
+  .marquee-track .star{
+    display:inline-block;
+    width: 18px; height: 18px;
+    color: var(--clay);
+  }
+  @keyframes scroll{
+    from{ transform: translateX(0); }
+    to{ transform: translateX(-50%); }
+  }
+
+  /* ====================== SECTION ====================== */
+  section{ padding: 120px 0; position: relative; }
+  @media (max-width: 720px){ section{ padding: 80px 0; } }
+
+  .section-head{
+    display:grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 80px;
+    margin-bottom: 80px;
+    align-items: end;
+  }
+  @media (max-width: 900px){
+    .section-head{ grid-template-columns: 1fr; gap: 24px; }
+  }
+
+  .section-num{
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: var(--clay);
+    display:flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .section-num::before{
+    content:'';
+    width: 32px; height: 1px;
+    background: var(--clay);
+  }
+  .section-eyebrow{
+    margin-top: 18px;
+    font-family: var(--mono);
+    font-size: 13px;
+    letter-spacing: .04em;
+    color: var(--ink-mute);
+  }
+
+  .section-title{
+    font-size: clamp(42px, 6.4vw, 96px);
+    color: var(--ink);
+    max-width: 14ch;
+  }
+  .section-title .clay{ color: var(--clay); }
+  .section-title .italic{ font-style: italic; font-variation-settings: "opsz" 144, "SOFT" 70; }
+
+  /* ====================== INTRO / O NAMA ====================== */
+  .intro{
+    background: var(--paper);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+  .intro-grid{
+    display:grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 80px;
+    align-items: start;
+  }
+  @media (max-width: 900px){
+    .intro-grid{ grid-template-columns: 1fr; gap: 30px; }
+  }
+  .intro-grid .section-num{ margin-bottom: 24px; }
+  .intro-text{
+    font-family: var(--serif);
+    font-weight: 320;
+    font-variation-settings: "opsz" 144, "SOFT" 40;
+    font-size: clamp(24px, 2.4vw, 34px);
+    line-height: 1.32;
+    color: var(--ink);
+    letter-spacing: -.012em;
+  }
+  .intro-text .italic{ font-style: italic; font-variation-settings: "opsz" 144, "SOFT" 80; color: var(--clay); }
+  .intro-text strong{
+    font-weight: 600;
+    font-variation-settings: "opsz" 144, "SOFT" 20;
+  }
+
+  .signature{
+    margin-top: 36px;
+    display:flex;
+    align-items:center;
+    gap: 16px;
+  }
+  .signature-line{
+    flex: 1;
+    height: 1px;
+    background: var(--rule);
+  }
+  .signature-text{
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* ====================== USLUGE ====================== */
+  .services-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  @media (max-width: 900px){
+    .services-grid{ grid-template-columns: 1fr; gap: 30px; }
+  }
+  .service-card{
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+    display: flex;
+    flex-direction: column;
+  }
+  .service-card:hover{
+    border-color: var(--clay);
+    transform: translateY(-4px);
+    box-shadow: 0 24px 48px -20px rgba(20,17,13,.2);
+  }
+  .service-img{
+    aspect-ratio: 16/10;
+    overflow: hidden;
+    position: relative;
+    background: var(--bg-soft);
+  }
+  .service-img img{
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform .8s cubic-bezier(.2,.7,.2,1);
+  }
+  .service-card:hover .service-img img{ transform: scale(1.06); }
+  .service-tag{
+    position: absolute;
+    top: 20px; left: 20px;
+    background: var(--paper);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--ink);
+    backdrop-filter: blur(8px);
+  }
+  .service-num{
+    position: absolute;
+    top: 24px; right: 24px;
+    font-family: var(--serif);
+    font-weight: 300;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    font-size: 60px;
+    line-height: 1;
+    color: var(--paper);
+    text-shadow: 0 2px 12px rgba(0,0,0,.3);
+  }
+  .service-body{
+    padding: 36px 36px 36px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  .service-card h3{
+    font-family: var(--serif);
+    font-weight: 380;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    font-size: 36px;
+    line-height: 1.05;
+    margin-bottom: 14px;
+    letter-spacing: -.018em;
+  }
+  .service-card h3 .italic{ font-style: italic; color: var(--clay); }
+  .service-card > .service-body > p{
+    color: var(--ink-mute);
+    font-size: 16px;
+    line-height: 1.62;
+    margin-bottom: 24px;
+  }
+  .service-list{
+    list-style: none;
+    margin-top: auto;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+  }
+  .service-list li{
+    padding: 12px 0;
+    display:flex;
+    gap: 14px;
+    align-items: flex-start;
+    font-size: 15px;
+    color: var(--ink-soft);
+    border-bottom: 1px dashed var(--rule);
+  }
+  .service-list li:last-child{ border-bottom: none; }
+  .service-list li::before{
+    content: '→';
+    color: var(--clay);
+    font-family: var(--mono);
+    flex-shrink: 0;
+    font-weight: 600;
+  }
+
+  /* ====================== VOZILO / SPECS ====================== */
+  .vehicle{
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 0;
+    overflow: hidden;
+  }
+  .vehicle .section-num{ color: var(--clay); }
+  .vehicle .section-num::before{ background: var(--clay); }
+  .vehicle .section-title{ color: var(--paper); }
+  .vehicle .section-eyebrow{ color: rgba(251,247,238,.55); }
+
+  .vehicle-grid{
+    display:grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 80px;
+    align-items: start;
+  }
+  @media (max-width: 980px){ .vehicle-grid{ grid-template-columns: 1fr; gap: 40px; } }
+
+  .vehicle-image{
+    position: relative;
+    aspect-ratio: 4/5;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #2a2520;
+  }
+  .vehicle-image img{
+    width: 100%; height: 100%; object-fit: cover;
+  }
+  .vehicle-overlay{
+    position: absolute;
+    bottom: 24px; left: 24px; right: 24px;
+    padding: 22px 24px;
+    background: rgba(20,17,13,.75);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 12px;
+    border: 1px solid rgba(251,247,238,.12);
+    display:flex;
+    justify-content: space-between;
+    align-items:center;
+    gap: 20px;
+  }
+  .vehicle-overlay .lbl{
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: rgba(251,247,238,.6);
+    margin-bottom: 4px;
+  }
+  .vehicle-overlay .val{
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 500;
+  }
+  .vehicle-overlay .val .italic{ font-style: italic; color: var(--clay); font-variation-settings: "opsz" 144, "SOFT" 70; }
+
+  .vehicle-info{
+    padding-top: 8px;
+  }
+  .vehicle-info h3{
+    font-family: var(--serif);
+    font-size: clamp(38px, 4.8vw, 64px);
+    font-weight: 360;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    line-height: 1.02;
+    margin-bottom: 18px;
+    letter-spacing: -.02em;
+  }
+  .vehicle-info h3 .italic{ font-style: italic; color: var(--clay); }
+  .vehicle-info p{
+    color: rgba(251,247,238,.7);
+    margin-bottom: 36px;
+    max-width: 50ch;
+    font-size: 16.5px;
+    line-height: 1.62;
+  }
+
+  .specs-table{
+    border-top: 1px solid rgba(251,247,238,.12);
+  }
+  .spec-row{
+    display:grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: baseline;
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(251,247,238,.12);
+    gap: 16px;
+  }
+  .spec-row .key{
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: rgba(251,247,238,.6);
+  }
+  .spec-row .value{
+    font-family: var(--serif);
+    font-size: 26px;
+    font-weight: 380;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    color: var(--paper);
+    text-align: right;
+    letter-spacing: -.01em;
+  }
+  .spec-row .value small{
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--clay);
+    margin-left: 4px;
+    letter-spacing: 0;
+  }
+
+  /* dimension visualization */
+  .dim-viz{
+    margin-top: 36px;
+    padding: 24px;
+    background: rgba(251,247,238,.04);
+    border: 1px solid rgba(251,247,238,.12);
+    border-radius: 12px;
+  }
+  .dim-viz-title{
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: rgba(251,247,238,.55);
+    margin-bottom: 18px;
+  }
+  .dim-box{
+    position: relative;
+    aspect-ratio: 300/166;
+    border: 1.5px solid var(--clay);
+    border-radius: 4px;
+    background: rgba(185,74,28,.06);
+  }
+  .dim-label-x, .dim-label-y, .dim-label-z{
+    position: absolute;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--paper);
+    background: var(--ink);
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid var(--clay);
+  }
+  .dim-label-x{ bottom: -14px; left: 50%; transform: translateX(-50%); }
+  .dim-label-y{ left: -14px; top: 50%; transform: translateY(-50%) rotate(-90deg); transform-origin: center; }
+  .dim-label-z{ top: -14px; right: 12px; }
+
+  /* ====================== PROCESS ====================== */
+  .process-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--rule);
+  }
+  @media (max-width: 900px){ .process-grid{ grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 540px){ .process-grid{ grid-template-columns: 1fr; } }
+
+  .step{
+    padding: 40px 32px 36px;
+    border-right: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+    background: var(--paper);
+    transition: background .3s ease;
+    position: relative;
+  }
+  .step:hover{ background: var(--bg-soft); }
+  .step:last-child{ border-right: none; }
+  @media (max-width: 900px){
+    .step:nth-child(2){ border-right: none; }
+    .step:nth-child(3){ border-right: 1px solid var(--rule); }
+  }
+  @media (max-width: 540px){
+    .step{ border-right: none !important; }
+  }
+
+  .step-num{
+    font-family: var(--serif);
+    font-weight: 300;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    font-size: 80px;
+    line-height: 1;
+    color: var(--clay);
+    margin-bottom: 18px;
+    letter-spacing: -.04em;
+  }
+  .step-num .italic{ font-style: italic; font-variation-settings: "opsz" 144, "SOFT" 80; }
+  .step h4{
+    font-family: var(--serif);
+    font-weight: 500;
+    font-variation-settings: "opsz" 144, "SOFT" 20;
+    font-size: 22px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: var(--ink);
+    letter-spacing: -.01em;
+  }
+  .step p{
+    color: var(--ink-mute);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  /* ====================== GALERIJA ====================== */
+  .gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    grid-auto-rows: 90px;
+    gap: 16px;
+  }
+  .g-item{
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    background: var(--bg-soft);
+    border: 1px solid var(--rule);
+    cursor: pointer;
+  }
+  .g-item img{
+    width: 100%; height: 100%;
+    object-fit: cover;
+    transition: transform .9s cubic-bezier(.2,.7,.2,1), filter .5s ease;
+  }
+  .g-item:hover img{ transform: scale(1.07); }
+
+  .g-overlay{
+    position: absolute;
+    inset: 0;
+    display:flex;
+    align-items: flex-end;
+    padding: 22px;
+    background: linear-gradient(180deg, transparent 50%, rgba(20,17,13,.75) 100%);
+    opacity: 0;
+    transition: opacity .3s ease;
+  }
+  .g-item:hover .g-overlay{ opacity: 1; }
+  .g-overlay .cap{
+    color: var(--paper);
+    font-family: var(--serif);
+    font-weight: 380;
+    font-size: 22px;
+    line-height: 1.15;
+    letter-spacing: -.01em;
+  }
+  .g-overlay .cap small{
+    display:block;
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: rgba(251,247,238,.7);
+    margin-top: 8px;
+    font-weight: 400;
+  }
+
+  .g-1{ grid-column: span 7; grid-row: span 5; }
+  .g-2{ grid-column: span 5; grid-row: span 3; }
+  .g-3{ grid-column: span 5; grid-row: span 2; }
+  .g-4{ grid-column: span 4; grid-row: span 4; }
+  .g-5{ grid-column: span 4; grid-row: span 4; }
+  .g-6{ grid-column: span 4; grid-row: span 4; }
+  .g-7{ grid-column: span 12; grid-row: span 4; }
+
+  @media (max-width: 800px){
+    .gallery-grid{ grid-template-columns: repeat(2, 1fr); grid-auto-rows: 140px; gap: 12px; }
+    .g-1{ grid-column: span 2; grid-row: span 2; }
+    .g-2,.g-3,.g-4,.g-5,.g-6{ grid-column: span 1; grid-row: span 2; }
+    .g-7{ grid-column: span 2; grid-row: span 2; }
+  }
+
+  /* ====================== COVERAGE / RUTE ====================== */
+  .coverage{
+    background: var(--paper);
+    border-top: 1px solid var(--rule);
+    border-bottom: 1px solid var(--rule);
+  }
+  .coverage-grid{
+    display:grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+  }
+  @media (max-width: 900px){ .coverage-grid{ grid-template-columns: 1fr; gap: 40px; } }
+
+  .routes-list{
+    display:flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .route-item{
+    display:grid;
+    grid-template-columns: 1fr auto 1fr auto;
+    align-items: center;
+    gap: 20px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--rule);
+    transition: padding .25s ease;
+  }
+  .route-item:hover{ padding-left: 12px; padding-right: 12px; background: rgba(185,74,28,.04); border-radius: 8px; }
+  .route-item:first-child{ border-top: 1px solid var(--rule); }
+  .route-from, .route-to{
+    font-family: var(--serif);
+    font-size: 22px;
+    font-weight: 460;
+    color: var(--ink);
+    letter-spacing: -.01em;
+  }
+  .route-arrow{
+    font-family: var(--mono);
+    color: var(--clay);
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .route-time{
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    text-align: right;
+  }
+  @media (max-width: 600px){
+    .route-item{ grid-template-columns: 1fr 1fr; row-gap: 6px; }
+    .route-arrow{ display: none; }
+    .route-time{ grid-column: span 2; text-align: left; color: var(--clay); }
+  }
+
+  .coverage-card{
+    background: var(--bg);
+    border: 1px solid var(--rule);
+    border-radius: 18px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+  .coverage-card::before{
+    content:'';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 280px; height: 280px;
+    background: radial-gradient(circle, rgba(185,74,28,.08), transparent 60%);
+    pointer-events: none;
+  }
+  .coverage-card h3{
+    font-family: var(--serif);
+    font-weight: 380;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.05;
+    margin-bottom: 18px;
+    letter-spacing: -.018em;
+  }
+  .coverage-card h3 .italic{ font-style: italic; color: var(--clay); }
+  .coverage-card p{
+    color: var(--ink-mute);
+    margin-bottom: 28px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .coverage-tags{
+    display:flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .coverage-tag{
+    padding: 8px 16px;
+    border: 1px solid var(--rule-strong);
+    border-radius: 999px;
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    background: var(--paper);
+    transition: all .2s ease;
+  }
+  .coverage-tag:hover{
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+
+  /* ====================== TESTIMONIAL ====================== */
+  .testimonial-section{ background: var(--bg); }
+  .testimonials-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  @media (max-width: 900px){ .testimonials-grid{ grid-template-columns: 1fr; } }
+
+  .testi-card{
+    background: var(--paper);
+    border: 1px solid var(--rule);
+    border-radius: 16px;
+    padding: 36px 32px 32px;
+    display:flex;
+    flex-direction: column;
+    transition: border-color .3s ease, transform .3s ease;
+  }
+  .testi-card:hover{ border-color: var(--clay); transform: translateY(-3px); }
+  .testi-stars{
+    display:flex; gap: 3px;
+    margin-bottom: 18px;
+  }
+  .testi-stars svg{ width: 16px; height: 16px; fill: var(--clay); }
+  .testi-quote{
+    font-family: var(--serif);
+    font-weight: 380;
+    font-size: 19px;
+    line-height: 1.45;
+    color: var(--ink);
+    letter-spacing: -.005em;
+    margin-bottom: 24px;
+    flex: 1;
+  }
+  .testi-quote::before{
+    content: '"';
+    font-family: var(--serif);
+    font-size: 60px;
+    line-height: 0;
+    color: var(--clay);
+    margin-right: 4px;
+    font-style: italic;
+    vertical-align: -16px;
+  }
+  .testi-author{
+    border-top: 1px solid var(--rule);
+    padding-top: 18px;
+    display:flex;
+    align-items:center;
+    gap: 14px;
+  }
+  .testi-avatar{
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--clay);
+    color: var(--paper);
+    display:grid; place-items:center;
+    font-family: var(--serif);
+    font-weight: 600;
+    font-size: 16px;
+  }
+  .testi-info .name{
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .testi-info .role{
+    font-family: var(--mono);
+    font-size: 10.5px;
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+
+  /* ====================== FAQ ====================== */
+  .faq-list{
+    border-top: 1px solid var(--rule);
+  }
+  details.faq-item{
+    border-bottom: 1px solid var(--rule);
+    transition: background .25s ease;
+  }
+  details.faq-item[open]{ background: var(--paper); }
+  details.faq-item summary{
+    list-style: none;
+    cursor: pointer;
+    padding: 28px 32px 28px 0;
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+    font-family: var(--serif);
+    font-weight: 460;
+    font-size: 22px;
+    line-height: 1.3;
+    color: var(--ink);
+    letter-spacing: -.01em;
+    position: relative;
+  }
+  details.faq-item summary::-webkit-details-marker{ display:none; }
+  details.faq-item summary .plus{
+    flex-shrink: 0;
+    width: 32px; height: 32px;
+    border: 1px solid var(--rule-strong);
+    border-radius: 50%;
+    display:grid;
+    place-items:center;
+    transition: transform .3s ease, background .3s ease, color .3s ease;
+    color: var(--ink);
+  }
+  details.faq-item[open] summary .plus{
+    background: var(--clay);
+    border-color: var(--clay);
+    color: var(--paper);
+    transform: rotate(45deg);
+  }
+  details.faq-item summary .plus svg{ width: 14px; height: 14px; }
+  details.faq-item .faq-body{
+    padding: 0 80px 32px 0;
+    color: var(--ink-mute);
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 70ch;
+  }
+  @media (max-width: 600px){
+    details.faq-item summary{ font-size: 18px; padding-right: 16px; }
+    details.faq-item .faq-body{ padding-right: 16px; }
+  }
+
+  /* ====================== CONTACT / CTA ====================== */
+  .contact-section{
+    background: var(--ink);
+    color: var(--paper);
+    padding: 140px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .contact-section::before{
+    content:'';
+    position:absolute;
+    top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    background: radial-gradient(circle, rgba(185,74,28,.18), transparent 60%);
+    pointer-events: none;
+  }
+  .contact-section::after{
+    content: 'PEKONI';
+    position: absolute;
+    bottom: -90px;
+    left: 0; right: 0;
+    text-align: center;
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: clamp(160px, 28vw, 460px);
+    color: rgba(251,247,238,.04);
+    line-height: 1;
+    letter-spacing: -.04em;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .contact-grid{
+    display:grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 80px;
+    align-items: start;
+    position: relative;
+    z-index: 2;
+  }
+  @media (max-width: 900px){ .contact-grid{ grid-template-columns: 1fr; gap: 50px; } }
+
+  .contact-section .section-num{ color: var(--clay); margin-bottom: 26px; }
+  .contact-section .section-num::before{ background: var(--clay); }
+  .contact-headline{
+    font-family: var(--serif);
+    font-weight: 360;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+    font-size: clamp(56px, 9vw, 140px);
+    line-height: .98;
+    letter-spacing: -.024em;
+    margin-bottom: 32px;
+  }
+  .contact-headline .italic{ font-style: italic; color: var(--clay); font-variation-settings: "opsz" 144, "SOFT" 70; }
+  .contact-lede{
+    font-size: 18.5px;
+    color: rgba(251,247,238,.7);
+    max-width: 50ch;
+    margin-bottom: 40px;
+    line-height: 1.55;
+  }
+
+  .contact-cards{
+    display:flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .contact-card{
+    background: rgba(251,247,238,.04);
+    border: 1px solid rgba(251,247,238,.12);
+    border-radius: 16px;
+    padding: 28px;
+    transition: all .25s ease;
+    display:block;
+  }
+  .contact-card:hover{
+    background: rgba(251,247,238,.07);
+    border-color: var(--clay);
+    transform: translateY(-2px);
+  }
+  .contact-card .icon{
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: var(--clay);
+    color: var(--paper);
+    display:grid; place-items:center;
+    margin-bottom: 18px;
+  }
+  .contact-card .icon svg{ width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; }
+  .contact-card .lbl{
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: rgba(251,247,238,.55);
+    margin-bottom: 8px;
+  }
+  .contact-card .val{
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 1;
+    letter-spacing: -.01em;
+    color: var(--paper);
+    margin-bottom: 6px;
+  }
+  .contact-card .sub{
+    font-size: 13.5px;
+    color: rgba(251,247,238,.55);
+  }
+
+  /* ====================== FOOTER ====================== */
+  footer{
+    background: var(--bg);
+    padding: 70px 0 30px;
+  }
+  .footer-top{
+    display:grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid var(--rule);
+  }
+  @media (max-width: 900px){
+    .footer-top{ grid-template-columns: 1fr 1fr; gap: 36px; }
+  }
+  @media (max-width: 540px){
+    .footer-top{ grid-template-columns: 1fr; }
+  }
+
+  .footer-brand .footer-logo{
+    font-family: var(--serif);
+    font-weight: 460;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: -.022em;
+    margin-bottom: 14px;
+  }
+  .footer-brand .footer-logo .italic{ font-style: italic; color: var(--clay); font-variation-settings: "opsz" 144, "SOFT" 70; }
+  .footer-brand p{
+    color: var(--ink-mute);
+    max-width: 38ch;
+    font-size: 14.5px;
+    line-height: 1.55;
+  }
+
+  .footer-col h5{
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .26em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 18px;
+  }
+  .footer-col ul{ list-style: none; }
+  .footer-col li{ margin-bottom: 10px; }
+  .footer-col a{
+    font-size: 15px;
+    color: var(--ink-soft);
+    transition: color .2s ease;
+  }
+  .footer-col a:hover{ color: var(--clay); }
+
+  .footer-bottom{
+    padding-top: 30px;
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+  }
+  .footer-bottom p{
+    font-family: var(--mono);
+    font-size: 11.5px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .footer-bottom .made{
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 14px;
+    color: var(--ink-mute);
+  }
+
+  /* ====================== FLOATING CALL ====================== */
+  .floating-call{
+    position: fixed;
+    bottom: 22px; right: 22px;
+    z-index: 60;
+    width: 60px; height: 60px;
+    background: var(--clay);
+    color: var(--paper);
+    border-radius: 50%;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 32px rgba(185,74,28,.45);
+    transition: all .25s cubic-bezier(.2,.7,.2,1);
+  }
+  .floating-call::before{
+    content:'';
+    position:absolute;
+    inset: -6px;
+    border-radius: 50%;
+    border: 2px solid var(--clay);
+    opacity: 0;
+    animation: ringPulse 2s ease-out infinite;
+  }
+  @keyframes ringPulse{
+    0%{ opacity: .6; transform: scale(1); }
+    100%{ opacity: 0; transform: scale(1.4); }
+  }
+  .floating-call:hover{ background: var(--clay-deep); transform: scale(1.06); }
+  .floating-call svg{ width: 26px; height: 26px; fill: currentColor; }
+  @media (max-width: 880px){ .floating-call{ display:flex; } }
+
+  /* ====================== ANIM ====================== */
+  @keyframes fadeUp{
+    from{ opacity:0; transform: translateY(28px); }
+    to{ opacity:1; transform: translateY(0); }
+  }
+  .reveal{
+    opacity:0;
+    animation: fadeUp 1s cubic-bezier(.2,.7,.2,1) forwards;
+  }
+  .d-1{ animation-delay: .08s; }
+  .d-2{ animation-delay: .2s; }
+  .d-3{ animation-delay: .32s; }
+  .d-4{ animation-delay: .44s; }
+  .d-5{ animation-delay: .56s; }
+
+  /* ====================== TOOLTIP ====================== */
+  .ribbon{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 14px;
+    background: rgba(185,74,28,.12);
+    border: 1px solid rgba(185,74,28,.3);
+    border-radius: 999px;
+    font-family: var(--mono);
+    font-size: 11px;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--clay);
+  }
+  .ribbon .dot{
+    width: 6px; height: 6px;
+    background: var(--clay);
+    border-radius: 50%;
+    animation: pulse 2s ease-in-out infinite;
+  }
+
+</style>
+</head>
+<body>
+
+
+
+<!-- ==================== NAV ==================== -->
+<nav class="nav">
+  <div class="container nav-inner">
+    <a href="#" class="brand" aria-label="Pekoni Kombi Prevoz">
+      <span class="brand-mark"><img src="images/logo.png" alt="Pekoni"></span>
+      <span class="brand-text">
+        <span class="name">Pekoni</span>
+        <span class="tag">Kombi Prevoz</span>
+      </span>
+    </a>
+    <div class="nav-links">
+      <a href="#o-nama">O nama</a>
+      <a href="#usluge">Usluge</a>
+      <a href="#vozilo">Vozilo</a>
+      <a href="#galerija">Galerija</a>
+      <a href="#rute">Rute</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+    <a href="tel:+381063524231" class="nav-cta">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      Pozovi
+    </a>
+  </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="ribbon reveal d-1"><i class="dot"></i> Pozovite nas i opišite vaše potrebe</span>
+
+        <h1 class="display hero-headline reveal d-2" style="margin-top: 28px;">
+          <span class="underline-line">Selidbe</span><br>
+          <span class="italic clay">i&nbsp;prevoz</span><br>
+          <span>bez stresa.</span>
+        </h1>
+
+        <div class="hero-meta reveal d-3">
+          <span class="eyebrow">Opel Vivaro · L2 Long</span>
+          <span class="hero-meta-divider"></span>
+          <span class="eyebrow">Do 1.2 t · 300 cm</span>
+          <span class="hero-meta-divider"></span>
+          <span class="eyebrow eyebrow-clay">Novi Sad</span>
+        </div>
+
+        <p class="hero-lede reveal d-3">
+          <strong>Pekoni Kombi Prevoz</strong> nudi pouzdan transport robe i kompletne
+          selidbe stanova, kuća i kancelarija. Pažljivo rukovanje, jasna cena unapred
+          i — što je najvažnije — dolazimo na vreme. Svaki put.
+        </p>
+
+        <div class="hero-cta-row reveal d-4">
+          <a href="tel:+381063524231" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Pozovi i rezerviši
+          </a>
+          <a href="#usluge" class="btn btn-ghost">
+            Pogledaj usluge
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-feature reveal d-3">
+        <div class="hero-photo">
+          <img src="images/van-front.jpg" alt="Opel Vivaro spreman za posao u Novom Sadu">
+          <div class="hero-badge">
+            <i class="dot"></i> Spreman za posao
+          </div>
+          <div class="hero-rating">
+            <div>
+              <div class="stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <div class="lbl">Zadovoljni klijenti</div>
+            </div>
+            <div class="num">5.0</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== STATS ==================== -->
+<div class="stats-strip">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-num">1.2<span class="unit">t</span></div>
+        <div class="stat-lbl">Maks. nosivost</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">300<span class="unit">cm</span></div>
+        <div class="stat-lbl">Dužina tovara</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">L2<span class="italic">·</span>Long</div>
+        <div class="stat-lbl">Verzija kombija</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">7<span class="unit">/7</span></div>
+        <div class="stat-lbl">Dana u nedelji</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== MARQUEE ==================== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span class="row">
+      <span>Selidbe stanova</span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span><em>Prevoz nameštaja</em></span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span>Kancelarijske selidbe</span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span><em>Transport robe</em></span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span>Pakovanje</span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+    </span>
+    <span class="row">
+      <span>Selidbe stanova</span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span><em>Prevoz nameštaja</em></span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span>Kancelarijske selidbe</span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span><em>Transport robe</em></span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+      <span>Pakovanje</span>
+      <svg class="star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0l3 9h9l-7.5 5.5L19 24l-7-5.5L5 24l2.5-9.5L0 9h9z"/></svg>
+    </span>
+  </div>
+</div>
+
+<!-- ==================== O NAMA ==================== -->
+<section id="o-nama" class="intro">
+  <div class="container">
+    <div class="intro-grid">
+      <div>
+        <div class="section-num">01 — O nama</div>
+        <div class="section-eyebrow">Pekoni Kombi Prevoz</div>
+      </div>
+      <div>
+        <p class="intro-text">
+          Posao radimo <span class="italic">po vašem zahtevu</span> — bez naknadnih
+          troškova, bez kašnjenja. <strong>Vaše stvari</strong>
+          prenosimo pažljivo : brižljivo upakujemo, sigurno prevezemo i tačno
+          tamo gde treba <span class="italic">— ostavimo</span>.
+        </p>
+        <div class="signature">
+          <span class="signature-text">— Pekoni Tim</span>
+          <span class="signature-line"></span>
+          <span class="signature-text">Novi Sad · Srbija</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== USLUGE ==================== -->
+<section id="usluge">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">02 — Usluge</div>
+        <div class="section-eyebrow">Šta radimo</div>
+      </div>
+      <h2 class="display section-title">
+        Dva fokusa,<br>
+        <span class="italic clay">jedan standard.</span>
+      </h2>
+    </div>
+
+    <div class="services-grid">
+
+      <article class="service-card">
+        <div class="service-img">
+          <span class="service-tag">Usluga 01</span>
+          <span class="service-num">01</span>
+          <img src="images/border.jpg" alt="Kombi prevoz robe">
+        </div>
+        <div class="service-body">
+          <h3>Kombi <span class="italic">prevoz robe</span></h3>
+          <p>
+            Pouzdan transport paketa, mašina, materijala, alata i sitne robe — od
+            jedne adrese do druge, brzo i bez kompromisa. Spremni smo i za hitne
+            dostave istog dana.
+          </p>
+          <ul class="service-list">
+            <li>Lokalni prevoz po Novom Sadu i okolini</li>
+            <li>Međugradski prevoz širom Srbije</li>
+            <li>Međunarodne relacije po dogovoru</li>
+            <li>Hitne dostave u istom danu</li>
+            <li>Transport robe za pravna lica i firme</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="service-card">
+        <div class="service-img">
+          <span class="service-tag">Usluga 02</span>
+          <span class="service-num">02</span>
+          <img src="images/loading.jpg" alt="Selidbe stanova i kancelarija">
+        </div>
+        <div class="service-body">
+          <h3>Selidbe <span class="italic">stanova i firmi</span></h3>
+          <p>
+            Kompletna usluga selidbe — od pakovanja, demontaže i nošenja, do
+            transporta, raspakivanja i ponovnog postavljanja na novoj lokaciji.
+            Vi se opustite, mi radimo posao.
+          </p>
+          <ul class="service-list">
+            <li>Selidbe stanova i porodičnih kuća</li>
+            <li>Kancelarijske i poslovne selidbe</li>
+            <li>Pakovanje, streč folija i zaštita</li>
+            <li>Demontaža i ponovna montaža nameštaja</li>
+            <li>Pomoć radne snage po potrebi</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== VOZILO ==================== -->
+<section id="vozilo" class="vehicle">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">03 — Naš kombi</div>
+        <div class="section-eyebrow">Tehničke specifikacije</div>
+      </div>
+      <h2 class="display section-title">
+        <span class="italic">Opel</span> Vivaro<br>
+        L2 Long.
+      </h2>
+    </div>
+
+    <div class="vehicle-grid">
+
+      <div class="vehicle-image">
+        <img src="images/interior.jpg" alt="Tovarni prostor sa preciznim dimenzijama">
+        <div class="vehicle-overlay">
+          <div>
+            <div class="lbl">Tovarni prostor</div>
+            <div class="val">300 × 166 × 185 <span class="italic">cm</span></div>
+          </div>
+          <div>
+            <div class="lbl">Nosivost</div>
+            <div class="val">do 1.2 <span class="italic">t</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="vehicle-info">
+        <h3>1.6 BiTurbo · <span class="italic">L2 LONG</span></h3>
+        <p>
+          Moderan kombi sa produženom karoserijom sa dovoljno prostora 
+          za sve vaše stvari. Pouzdan, ekonomičan i spreman za svaki izazov — od
+          gradskih ulica do međugradskih ruta. Naše vozilo je redovno
+          održavano i opremljeno za siguran transport.
+        </p>
+
+        <div class="specs-table">
+          <div class="spec-row">
+            <span class="key">Model</span>
+            <span class="value">Opel Vivaro</span>
+          </div>
+          <div class="spec-row">
+            <span class="key">Verzija</span>
+            <span class="value">L2 Long</span>
+          </div>
+          <div class="spec-row">
+            <span class="key">Motor</span>
+            <span class="value">1.6 BiTurbo</span>
+          </div>
+          <div class="spec-row">
+            <span class="key">Nosivost</span>
+            <span class="value">1.200 <small>kg</small></span>
+          </div>
+          <div class="spec-row">
+            <span class="key">Dužina tovara</span>
+            <span class="value">300 <small>cm</small></span>
+          </div>
+          <div class="spec-row">
+            <span class="key">Širina</span>
+            <span class="value">166 <small>cm</small></span>
+          </div>
+          <div class="spec-row">
+            <span class="key">Visina (vrh)</span>
+            <span class="value">185 <small>cm</small></span>
+          </div>
+          <div class="spec-row">
+            <span class="key">Visina (bočno)</span>
+            <span class="value">140 <small>cm</small></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== KAKO RADIMO ==================== -->
+<section id="kako-radimo">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">04 — Kako radimo</div>
+        <div class="section-eyebrow">Proces u 4 koraka</div>
+      </div>
+      <h2 class="display section-title">
+        Bez improvizacije,<br>
+        <span class="italic clay">samo plan.</span>
+      </h2>
+    </div>
+
+    <div class="process-grid">
+      <div class="step">
+        <div class="step-num">01<span class="italic">.</span></div>
+        <h4>Poziv i dogovor</h4>
+        <p>
+          Pozovete nas, opišete posao — adrese, tip robe, željeni termin.
+          Odmah dobijate jasnu ponudu i predlog vremena.
+        </p>
+      </div>
+      <div class="step">
+        <div class="step-num">02<span class="italic">.</span></div>
+        <h4>Procena i priprema</h4>
+        <p>
+          Po potrebi izlazimo na lice mesta. Pakujemo i zaštitimo ih, demontiramo nameštaj.
+        </p>
+      </div>
+      <div class="step">
+        <div class="step-num">03<span class="italic">.</span></div>
+        <h4>Utovar i transport</h4>
+        <p>
+          Sigurno učvršćujemo tovar u kombiju. Vozimo pažljivo i brzo —
+          najkraćom razumnom rutom.
+        </p>
+      </div>
+      <div class="step">
+        <div class="step-num">04<span class="italic">.</span></div>
+        <h4>Istovar na adresi</h4>
+        <p>
+          Iznosimo, postavljamo i po potrebi ponovo montiramo nameštaj.
+          Vi proveravate i — gotovo.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== GALERIJA ==================== -->
+<section id="galerija" class="intro">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">05 — Galerija</div>
+        <div class="section-eyebrow">Iz prakse</div>
+      </div>
+      <h2 class="display section-title">
+        Posao koji<br>
+        <span class="italic clay">radimo svaki dan.</span>
+      </h2>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="g-item g-1">
+        <img src="images/van-front.jpg" alt="Opel Vivaro u Novom Sadu">
+        <div class="g-overlay">
+          <div class="cap">Opel Vivaro · L2 Long
+            <small>Spreman za polazak</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="g-item g-2">
+        <img src="images/loading.jpg" alt="Utovar nameštaja">
+        <div class="g-overlay">
+          <div class="cap">Selidba u centru
+            <small>Utovar nameštaja</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="g-item g-3">
+        <img src="images/border.jpg" alt="Granični prelaz Sremska Rača">
+        <div class="g-overlay">
+          <div class="cap">Sremska Rača
+            <small>Međunarodne relacije</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="g-item g-4">
+        <img src="images/move1.jpg" alt="Pažljivo upakovan nameštaj">
+        <div class="g-overlay">
+          <div class="cap">Sigurno upakovano
+            <small>Streč folija &amp; zaštita</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="g-item g-5">
+        <img src="images/move2.jpg" alt="Spremno za transport">
+        <div class="g-overlay">
+          <div class="cap">Pred polazak
+            <small>Spremno za put</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="g-item g-6">
+        <img src="images/move3.jpg" alt="Detaljno pakovanje">
+        <div class="g-overlay">
+          <div class="cap">Detalj pakovanja
+            <small>Komad po komad</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="g-item g-7">
+        <img src="images/interior.jpg" alt="Unutrašnjost kombija sa dimenzijama">
+        <div class="g-overlay">
+          <div class="cap">Tovarni prostor · 300 × 166 × 185 cm
+            <small>Više nego što mislite da staje</small>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ==================== RUTE / COVERAGE ==================== -->
+<section id="rute" class="coverage">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">06 — Rute</div>
+        <div class="section-eyebrow">Gde sve idemo</div>
+      </div>
+      <h2 class="display section-title">
+        Pokrivamo<br>
+        <span class="italic clay">ceo region.</span>
+      </h2>
+    </div>
+
+    <div class="coverage-grid">
+      <div>
+        <div class="routes-list">
+          <div class="route-item">
+            <span class="route-from">Novi Sad</span>
+            <span class="route-arrow">→</span>
+            <span class="route-to">Beograd</span>
+            <span class="route-time"></span>
+          </div>
+          <div class="route-item">
+            <span class="route-from">Novi Sad</span>
+            <span class="route-arrow">→</span>
+            <span class="route-to">Subotica</span>
+            <span class="route-time"></span>
+          </div>
+          <div class="route-item">
+            <span class="route-from">Novi Sad</span>
+            <span class="route-arrow">→</span>
+            <span class="route-to">Zagreb</span>
+            <span class="route-time"></span>
+          </div>
+          <div class="route-item">
+            <span class="route-from">Novi Sad</span>
+            <span class="route-arrow">→</span>
+            <span class="route-to">Kragujevac</span>
+            <span class="route-time"></span>
+          </div>
+          <div class="route-item">
+            <span class="route-from">Novi Sad</span>
+            <span class="route-arrow">→</span>
+            <span class="route-to">Banja Luka</span>
+            <span class="route-time"></span>
+          </div>
+          <div class="route-item">
+            <span class="route-from">Bilo gde</span>
+            <span class="route-arrow">→</span>
+            <span class="route-to">Vam zatreba.</span>
+            <span class="route-time"></span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="coverage-card">
+        <h3>Vozimo gde god<br><span class="italic">vi treba.</span></h3>
+        <p>
+          Gradske selidbe, međugradski prevoz, ili izlazak preko granice —
+          dogovaramo svaku rutu po potrebi. Iskustvo na svim važnijim relacijama
+          u regionu.
+        </p>
+        <div class="coverage-tags">
+          <span class="coverage-tag">Vojvodina</span>
+          <span class="coverage-tag">Beograd</span>
+          <span class="coverage-tag">Cela Srbija</span>
+          <span class="coverage-tag">BiH</span>
+          <span class="coverage-tag">Hrvatska</span>
+          <span class="coverage-tag">Crna Gora</span>
+          <span class="coverage-tag">Mađarska</span>
+          <span class="coverage-tag">Slovenija</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== TESTIMONIALS ==================== -->
+<section class="testimonial-section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">07 — Iskustva</div>
+        <div class="section-eyebrow">Šta kažu klijenti</div>
+      </div>
+      <h2 class="display section-title">
+        Ljudi koji su<br>
+        <span class="italic clay">već prošli kroz ovo.</span>
+      </h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <article class="testi-card">
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="testi-quote">
+          Stigli su tačno na minut, sve upakovali kao profesionalci i kompletna
+          selidba je bila gotova brže nego što sam očekivao. Ništa nije ogrebano —
+          preporuka!
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">M</div>
+          <div class="testi-info">
+            <div class="name">Miloš P.</div>
+            <div class="role">Selidba stana · Novi Sad</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="testi-quote">
+          Pozvao sam u petak popodne za prevoz robe, došli su isti dan. Cena
+          poštena, ljudi pristojni. Već treći put da ih angažujem za posao firme.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div class="testi-info">
+            <div class="name">Ana K.</div>
+            <div class="role">Transport robe · Beograd</div>
+          </div>
+        </div>
+      </article>
+
+      <article class="testi-card">
+        <div class="testi-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="testi-quote">
+          Selili smo kompletnu kancelariju. Sve od kompjutera do velikih radnih
+          stolova — sve je stiglo netaknuto. Komunikacija odlična od početka do
+          kraja.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div class="testi-info">
+            <div class="name">Stefan J.</div>
+            <div class="role">Kancelarijska selidba · Novi Sad</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FAQ ==================== -->
+<section id="pitanja" class="intro">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="section-num">08 — Pitanja</div>
+        <div class="section-eyebrow">Često postavljana</div>
+      </div>
+      <h2 class="display section-title">
+        Pre nego što<br>
+        <span class="italic clay">pozovete.</span>
+      </h2>
+    </div>
+
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>
+          Koliko košta selidba ili prevoz?
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="faq-body">
+          Cena zavisi od količine robe, udaljenosti i da li je potrebna pomoć
+          radne snage. Pozovite, opišite posao i odmah dobijate jasnu ponudu —
+          bez skrivenih troškova i naknadnih dodataka.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          Da li treba sam da pakujem stvari?
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="faq-body">
+          Ne mora — možemo sve sami da upakujemo i zaštitimo.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          Radite li selidbe vikendom i praznicima?
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="faq-body">
+          Da, dostupni smo svaki dan u nedelji, uključujući vikende i praznike.
+          Uz dogovor termina unapred, sve je moguće.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          Šta sve može da stane u kombi?
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="faq-body">
+          Tovarni prostor je 300 cm dužine, 166 cm širine i do 185 cm visine,
+          sa nosivošću do 1.2 tone.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          Idete li van Srbije?
+          <span class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span>
+        </summary>
+        <div class="faq-body">
+          Da, radimo i međunarodne relacije — najčešće Bosna i Hercegovina,
+          Hrvatska, Crna Gora, Mađarska i Slovenija. Sve uz dogovor.
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== KONTAKT ==================== -->
+<section id="kontakt" class="contact-section">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <div class="section-num">09 — Kontakt</div>
+        <h2 class="contact-headline">
+          Spremni za<br>
+          <span class="italic">polazak?</span>
+        </h2>
+        <p class="contact-lede">
+          Pozovite, opišite šta treba prevesti ili preseliti. Odmah dobijate jasnu
+          ponudu, predlog termina i odgovore na sva pitanja. <strong style="color:var(--paper);">Bez obaveze.</strong>
+        </p>
+
+        <a href="tel:+381063524231" class="btn btn-primary" style="margin-bottom: 16px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Pozovi 063/524-231
+        </a>
+      </div>
+
+      <div class="contact-cards">
+        <a href="tel:+381063524231" class="contact-card">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div class="lbl">Telefon · Viber · WhatsApp</div>
+          <div class="val">063/524-231</div>
+          <div class="sub">Dostupni svaki dan, i van radnog vremena.</div>
+        </a>
+
+        <div class="contact-card" style="cursor: default;">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="lbl">Lokacija</div>
+          <div class="val">Novi Sad</div>
+          <div class="sub">Pokrivamo Vojvodinu, Srbiju i ceo region.</div>
+        </div>
+
+        <div class="contact-card" style="cursor: default;">
+          <div class="icon">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <div class="lbl">Radno vreme</div>
+          <div class="val">7 / 7 dana</div>
+          <div class="sub">Hitne intervencije i van radnog vremena.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="container">
+
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">Pekoni<span class="italic">.</span></div>
+        <p>
+          Kombi prevoz i selidbe iz Novog Sada.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h5>Navigacija</h5>
+        <ul>
+          <li><a href="#o-nama">O nama</a></li>
+          <li><a href="#usluge">Usluge</a></li>
+          <li><a href="#vozilo">Vozilo</a></li>
+          <li><a href="#galerija">Galerija</a></li>
+          <li><a href="#rute">Rute</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Usluge</h5>
+        <ul>
+          <li><a href="#usluge">Selidbe stanova</a></li>
+          <li><a href="#usluge">Kancelarijske selidbe</a></li>
+          <li><a href="#usluge">Prevoz robe</a></li>
+          <li><a href="#usluge">Pakovanje</a></li>
+          <li><a href="#usluge">Međunarodni prevoz</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Kontakt</h5>
+        <ul>
+          <li><a href="tel:+381063524231">063/524-231</a></li>
+          <li><a href="#kontakt">Novi Sad, Srbija</a></li>
+          <li><a href="#kontakt">7 / 7 dana</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Pekoni Kombi Prevoz · Sva prava zadržana</p>
+      <p class="made">Izrađeno sa pažnjom · Novi Sad</p>
+    </div>
+
+  </div>
+</footer>
+
+<!-- ==================== FLOATING CALL ==================== -->
+<a href="tel:+381063524231" class="floating-call" aria-label="Pozovi">
+  <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 0 0-1.01.24l-1.57 1.97c-2.83-1.35-5.48-3.9-6.89-6.83l1.95-1.66c.27-.28.35-.67.24-1.02-.37-1.11-.56-2.3-.56-3.53 0-.54-.45-.99-.99-.99H4.19C3.65 3 3 3.24 3 3.99 3 13.28 10.73 21 20.01 21c.71 0 .99-.63.99-1.18v-3.45c0-.54-.45-.99-.99-.99z"/></svg>
+</a>
+
+<script>
+  // Smooth scroll behavior is already in CSS, but this ensures details accordion has nice transition
+  document.querySelectorAll('details.faq-item').forEach((d) => {
+    d.addEventListener('toggle', () => {
+      if (d.open) {
+        document.querySelectorAll('details.faq-item').forEach((other) => {
+          if (other !== d) other.open = false;
+        });
+      }
+    });
+  });
+
+  // Intersection observer for reveal-on-scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('reveal');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  document.querySelectorAll('.section-head, .service-card, .step, .testi-card, .route-item, .g-item').forEach(el => {
+    el.style.opacity = '0';
+    observer.observe(el);
+  });
+</script>
+
+</body>
+</html>
